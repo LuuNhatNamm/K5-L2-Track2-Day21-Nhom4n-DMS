@@ -24,6 +24,40 @@ và nộp link fork public có tag `day21-submission` qua LMS trước [hạn n�
 Lời giải mẫu, gold của các nhóm, sinh đề theo seed bí mật và chấm tự động nằm ở repo riêng **day21-dms-lab-coach**
 (không phát cho học viên).
 
+## Thiết lập cho nhóm g03
+
+Nhánh mặc định của fork là `main`. Mỗi thành viên chạy CVAT trên máy mình và giải nén gói `day21-g03-package.zip` do Coach cấp
+vào gốc repo. Gói đã giải nén phải có `data/manifests/clips.csv` và `data/manifests/frame_map.csv`.
+
+| Mục | Cấu hình |
+|---|---|
+| Môi trường | Python 3.10 trở lên, FFmpeg và FFprobe trên `PATH`, thư viện trong `requirements.txt`. Có hướng dẫn cho Windows, macOS và Linux trong [STUDENT_LAB.md](STUDENT_LAB.md#2-bạn-nhận-được-gì). |
+| CVAT local | Tạo `.env` từ `.env.example`, đặt `CVAT_HOST=http://localhost:8080` nếu dùng cổng mặc định và điền `CVAT_TOKEN` của máy mình. |
+| Schema | `config/lab.yaml` dùng guideline `dms-lab-v1.1` ở 30 fps. `config/taxonomy.v1.1.yaml` định nghĩa nhãn, `config/skeleton50.yaml` định nghĩa 7 cụm và 50 point ID. Khi cần sinh lại JSON cho CVAT, dùng `python -m dms_lab labels`. |
+| Chia clip | A làm `c1`, B làm `c2`, C làm `c3`. Mỗi clip có một task state và một task landmark. Người gán độc lập dùng `c1 --replica 2` và hoàn tất bản của mình trước khi xem bản A. |
+
+Chạy từ gốc repo. Thay `c1` bằng clip được giao. Kiểm tra preflight có `0 FAIL` và dry-run liệt kê đúng hai task
+tiền tố `day21-g03` trước khi chạy lại `create-tasks` với `--apply` trên CVAT local.
+
+```sh
+python -m dms_lab prepare --manifest data/manifests/clips.csv --out data/prepared --seed 21
+python -m dms_lab preflight --cvat on
+python -m dms_lab create-tasks --clips c1
+```
+
+### Gom kết quả QC
+
+- Sau khi Save trên CVAT, xuất bản đầu vào `exports/before/` và bản đã sửa vào `exports/after/`. Bản độc lập `-r2`
+  nằm trong `exports/overlap/`. Dùng định dạng `CVAT for video 1.1` cho state, `CVAT for images 1.1` cho landmark,
+  tắt `Save images` và làm sạch thông tin tài khoản trong ZIP trước khi chạy `normalize`. [Quy trình xuất và kiểm](STUDENT_LAB.md#5-quy-trình-bắt-buộc)
+- Data engineer gom đủ **6 ZIP cho mỗi lượt before và after**, gồm 2 ZIP cho mỗi clip, rồi chạy `normalize` và `check`.
+  Khi có thêm 2 ZIP `-r2`, chạy `compare --intersect` trên phần overlap. Kết quả chuẩn hóa nằm trong `work/`, báo cáo
+  nằm trong `reports/` và quyết định review/QC nằm trong `qc/`. [Danh sách tệp cần nộp](SUBMISSION.md#tệp-cần-nộp)
+- Tại lần kiểm ngày 07/12/2026, bản sau sửa của `g03-c1` có **0 blocker, 0 error và 1 review**. Đoạn nhắm mắt ở
+  frame 466–479 chạm cuối clip nên được ghi `pending`. Lượt kiểm toàn nhóm cần thêm 4 ZIP sau sửa của `c2` và `c3`.
+- Giữ `.env`, gói đề, ảnh, video và `data/manifests/tasks.json` trên máy. Dùng `git status --short` để kiểm tra danh
+  sách thay đổi trước khi commit lên fork. [Quy tắc dữ liệu](RULES.md)
+
 ## Bắt đầu theo vai trò
 
 | Bạn là | Đọc | Việc đầu tiên |
