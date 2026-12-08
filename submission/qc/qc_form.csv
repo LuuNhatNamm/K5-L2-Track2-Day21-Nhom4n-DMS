@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,g03-c1:0–479,pass,,"states.csv after đủ 480 ô frame. Checker không báo lỗi enum, trường bắt buộc hoặc tổng hợp trạng thái mắt.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A2,g03-c1,"g03-c1:17–18, 33–34, 187–194",pass,,Đối chiếu mắt trên các frame nêu ở sample_id với hai trường eye_left và eye_right trong states.csv after.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A3,g03-c1,g03-c1:0–479,pass,,"qc/adjudication_c1.md: mắt bất đối xứng 188–193, giữ unknown cho trạng thái tổng hợp.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A4,g03-c1,g03-c1:0–479,pass,,manifest/clips.csv ghi modality=synthetic_rgb. c2 là hình xám mô phỏng.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A5,g03-c1,g03-c1:0–479,pass,,"states.csv và issues.csv after. Ca kiểm: c1 dùng asymmetric và partial_event. c2 dùng ambiguous_target khi ánh mắt chưa rõ, outside khi mất mặt.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A6,g03-c1,"g03-c1:28, 81, 191",pass,,"faces.csv và landmarks.csv after đủ một box driver, 7 cụm và 50 ID trong cùng group khác 0 trên mỗi ảnh.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A7,g03-c1,"g03-c1:28, 81, 191",pass,,"Đã đối chiếu overlay ở ba frame 28, 81, 191. Vị trí các cụm theo mắt, lông mày, sống mũi và môi phù hợp ở mẫu kiểm.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A8,g03-c1,"g03-c1:28, 81, 191",pass,,"manifest/clips.csv ghi quyền perm-synth-0001, CC0-synthetic. faces.csv after có đúng một box driver trên mỗi ảnh. states.csv dùng drv-g03 xuyên suốt clip.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B1,g03-c1,"g03-c1:18–33, 466–479",pass,,events.csv after. Các khoảng đều nằm trong 0–479 và dùng cùng frame_map.csv.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B2,g03-c1,"g03-c1:18–33, 466–479",pass,,"30 fps. eyes_closed 18–33 đủ 16 frame. 466–479 gồm 14 frame, giữ pending.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B3,g03-c1,"g03-c1:18–33, 466–479",pass,MANUAL-c1-r2-boundary,Đã đối chiếu trên video tại biên trước và sau đoạn quan sát được. Đoạn pending có biên phải là cuối clip. Overlap lệch điểm kết thúc 1 frame. Giữ mốc 33 theo video.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B4,g03-c1,"g03-c1:18–33, 466–479",pass,,"Trong mẫu khoảng sự kiện ở sample_id, các khoảng đã xác nhận trên video có mặt trong events.csv after.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B5,g03-c1,"g03-c1:18–33, 466–479",pass,,Đọc lại annotations-only ZIP after qua normalize. Không có flag EVENT_OVERLAP hoặc EXPORT_CONFLICT.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B6,g03-c1,"g03-c1:18–33, 466–479",pass,,466–479 có partial_event và xuất pending. Hai mắt bất đối xứng ở 188–193 giữ dấu hiệu cần xem lại.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B7,g03-c1,"g03-c1:18–33, 466–479",pass,,events.csv after có mã băm ZIP nguồn và guideline_version=dms-lab-v1.1. Khớp cờ event trong states.csv.,Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A6,g03-c1r,g03-c1r:0,pass,,"faces.csv và landmarks.csv after đủ một box driver, 7 cụm và 50 ID trong cùng group khác 0 trên mỗi ảnh.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A7,g03-c1r,g03-c1r:0,pass,,Nam đã đối chiếu vị trí landmark trên ảnh LaPa gốc g03-c1r và thông qua mục A7 của bản after hiện tại.,Thủy,2026-12-08T09:22:48+07:00,1cd8a9d3deb2
+A,A8,g03-c1r,g03-c1r:0,pass,,"manifest/clips.csv ghi quyền lapa-licence-teaching, chỉ dùng ảnh tại máy. faces.csv after có đúng một box driver trên mỗi ảnh.",Thủy,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A1,g03-c2,g03-c2:0–479,pass,,"states.csv after đủ 480 ô frame. Checker không báo lỗi enum, trường bắt buộc hoặc tổng hợp trạng thái mắt.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A2,g03-c2,"g03-c2:98–99, 128–129, 205, 231, 252",pass,,Đối chiếu mắt trên các frame nêu ở sample_id với hai trường eye_left và eye_right trong states.csv after.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A3,g03-c2,g03-c2:0–479,pass,,"Video 52–64 cho thấy mất mặt ở 53–63, nhãn outside và trạng thái unknown phù hợp tại đoạn đó.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A4,g03-c2,g03-c2:0–479,pass,,manifest/clips.csv ghi modality=simulated_gray. c2 là hình xám mô phỏng.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A5,g03-c2,g03-c2:0–479,pass,,"states.csv và issues.csv after. Ca kiểm: c1 dùng asymmetric và partial_event. c2 dùng ambiguous_target khi ánh mắt chưa rõ, outside khi mất mặt.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A6,g03-c2,"g03-c2:120, 216, 261",pass,,"faces.csv và landmarks.csv after đủ một box driver, 7 cụm và 50 ID trong cùng group khác 0 trên mỗi ảnh.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A7,g03-c2,"g03-c2:120, 216, 261",pass,,"Đã đối chiếu overlay ở ba frame 120, 216, 261. Vị trí các cụm theo mắt, lông mày, sống mũi và môi phù hợp ở mẫu kiểm.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A8,g03-c2,"g03-c2:120, 216, 261",pass,,"manifest/clips.csv ghi quyền perm-synth-0001, CC0-synthetic. faces.csv after có đúng một box driver trên mỗi ảnh. states.csv dùng drv-g03 xuyên suốt clip.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B1,g03-c2,g03-c2:99–128,pass,,events.csv after. Các khoảng đều nằm trong 0–479 và dùng cùng frame_map.csv.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B2,g03-c2,g03-c2:99–128,pass,,30 fps. phone 99–128 đủ 30 frame.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B3,g03-c2,g03-c2:99–128,pass,,Đã đối chiếu trên video tại biên trước và sau đoạn quan sát được. Đoạn pending có biên phải là cuối clip. Mốc 98/99 và 128/129.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B4,g03-c2,g03-c2:99–128,pass,,"Trong mẫu khoảng sự kiện ở sample_id, các khoảng đã xác nhận trên video có mặt trong events.csv after.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B5,g03-c2,g03-c2:99–128,pass,,Đọc lại annotations-only ZIP after qua normalize. Không có flag EVENT_OVERLAP hoặc EXPORT_CONFLICT.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B6,g03-c2,g03-c2:99–128,pass,,Mất mặt 53–63: giữ outside và unknown. Phone 99–128 xác định được qua video.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B7,g03-c2,g03-c2:99–128,pass,,events.csv after có mã băm ZIP nguồn và guideline_version=dms-lab-v1.1. Khớp cờ event trong states.csv.,Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A6,g03-c2r,g03-c2r:0,pass,VISIBILITY_MIN-590fe38593;VISIBILITY_MIN-d3b67ea490,Nam đã đối chiếu ảnh LaPa gốc c2r và thông qua trạng thái occluded với lý do sunglasses cho hai cụm mắt.,Đức,2026-12-08T09:22:48+07:00,1cd8a9d3deb2
+A,A7,g03-c2r,g03-c2r:0,pass,VISIBILITY_MIN-590fe38593;VISIBILITY_MIN-d3b67ea490,Nam đã đối chiếu vị trí landmark trên ảnh LaPa gốc g03-c2r và thông qua mục A7 của bản after hiện tại.,Đức,2026-12-08T09:22:48+07:00,1cd8a9d3deb2
+A,A8,g03-c2r,g03-c2r:0,pass,,"manifest/clips.csv ghi quyền lapa-licence-teaching, chỉ dùng ảnh tại máy. faces.csv after có đúng một box driver trên mỗi ảnh.",Đức,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A1,g03-c3,g03-c3:0–479,pass,,"states.csv after đủ 480 ô frame. Checker không báo lỗi enum, trường bắt buộc hoặc tổng hợp trạng thái mắt.",Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A2,g03-c3,"g03-c3:124–125, 139–140, 471–472",pass,,Đối chiếu mắt trên các frame nêu ở sample_id với hai trường eye_left và eye_right trong states.csv after.,Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A3,g03-c3,g03-c3:0–479,pass,MANUAL-c3-nose-reason,"Ảnh 178 tay che mắt, 233 kính râm và 319 khẩu trang. Hai điểm sống mũi tại 319 có lý do mask.",Quang,2026-12-08T09:16:59+07:00,1cd8a9d3deb2
+A,A4,g03-c3,g03-c3:0–479,pass,,manifest/clips.csv ghi modality=synthetic_rgb. c2 là hình xám mô phỏng.,Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A5,g03-c3,"g03-c3:125–139, 472–479",pass,UNKNOWN_NO_REASON-f460c4c1bc;MANUAL-c3-partial-reason,15/15 frame ở 125–139 có occlusion và 8/8 frame ở 472–479 có partial_event. Tất cả bật can_review.,Quang,2026-12-08T09:16:59+07:00,1cd8a9d3deb2
+A,A6,g03-c3,"g03-c3:178, 233, 319",pass,MANUAL-c3-nose-reason,"Mỗi ảnh có 1 box driver và 7 cụm chung group. Đủ 50 ID mỗi ảnh. Điểm occluded/outside có lý do, gồm ID 12 và 13 ở 319.",Quang,2026-12-08T09:16:59+07:00,1cd8a9d3deb2
+A,A7,g03-c3,"g03-c3:178, 233, 319",pass,MANUAL-c3-nose-reason,"Overlay ba ảnh tổng hợp đã được đối chiếu. Ở 319, ID 12–13 giữ vị trí ước lượng dọc sống mũi và ghi occluded với lý do mask.",Quang,2026-12-08T09:16:59+07:00,1cd8a9d3deb2
+A,A8,g03-c3,"g03-c3:178, 233, 319",pass,MISSING_DRIVER-0e5f9dfb3f,Đối chiếu cùng một track tài xế trên 480 frame. Bản dùng cho bài nộp có mã nhóm drv-g03 đồng nhất; quyền perm-synth-0001.,Quang,2026-12-08T09:16:59+07:00,1cd8a9d3deb2
+B,B1,g03-c3,"g03-c3:55–84, 472–479",pass,,events.csv after. Các khoảng đều nằm trong 0–479 và dùng cùng frame_map.csv.,Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B2,g03-c3,"g03-c3:55–84, 472–479",pass,,"30 fps. yawn 55–84 đủ 30 frame. 472–479 gồm 8 frame, giữ pending.",Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B3,g03-c3,"g03-c3:55–84, 472–479",pass,,"Đã đối chiếu trên video tại biên trước và sau đoạn quan sát được. Đoạn pending có biên phải là cuối clip. Mốc 54/55, 84/85 và 471/472.",Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B4,g03-c3,"g03-c3:55–84, 472–479",pass,,"Trong mẫu khoảng sự kiện ở sample_id, các khoảng đã xác nhận trên video có mặt trong events.csv after.",Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B5,g03-c3,"g03-c3:55–84, 472–479",pass,,Đọc lại annotations-only ZIP after qua normalize. Không có flag EVENT_OVERLAP hoặc EXPORT_CONFLICT.,Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+B,B6,g03-c3,"g03-c3:55–84, 472–479",pass,MANUAL-c3-partial-reason,"472–479 ghi partial_event, can_review=true. Xuất đúng pending với partial_end=1.",Quang,2026-12-08T09:16:59+07:00,1cd8a9d3deb2
+B,B7,g03-c3,"g03-c3:55–84, 472–479",pass,,events.csv after có mã băm ZIP nguồn và guideline_version=dms-lab-v1.1. Khớp cờ event trong states.csv.,Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A6,g03-c3r,g03-c3r:0,pass,,"faces.csv và landmarks.csv after đủ một box driver, 7 cụm và 50 ID trong cùng group khác 0 trên mỗi ảnh.",Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
+A,A7,g03-c3r,g03-c3r:0,pass,,Nam đã đối chiếu vị trí landmark trên ảnh LaPa gốc g03-c3r và thông qua mục A7 của bản after hiện tại.,Quang,2026-12-08T09:22:48+07:00,1cd8a9d3deb2
+A,A8,g03-c3r,g03-c3r:0,pass,,"manifest/clips.csv ghi quyền lapa-licence-teaching, chỉ dùng ảnh tại máy. faces.csv after có đúng một box driver trên mỗi ảnh.",Quang,2026-12-07T23:14:43+07:00,1cd8a9d3deb2
