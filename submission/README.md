@@ -56,7 +56,7 @@ Trong `normalized/normalization_report.json` của bộ nộp, khóa `config` d�
 
 | Thành viên | Đóng góp |
 |---|---|
-| Nam | Nhóm trưởng, gán state và landmark cho `c1`, kiểm bản `after`, chốt dùng bản `c1` sau phân xử và phụ trách báo cáo nhóm. |
-| Thủy | Gán state và landmark cho `c2`, cung cấp ZIP `before` và `after`, rà lại lông mày và hai mắt trên `c2r`. |
-| Đức | Gán state và landmark cho `c3`, cung cấp ZIP `before` và `after`, sửa lý do review cho 23 frame và lý do che khuất cho hai điểm sống mũi. |
-| Quang | Phụ trách lượt gán độc lập `c1-r2`, gồm video state và ba ảnh landmark tổng hợp, cung cấp hai ZIP overlap. |
+| Lưu Nhật Nam - 2A202603243  | Nhóm trưởng, gán state và landmark cho `c1`, kiểm bản `after`, chốt dùng bản `c1` sau phân xử và phụ trách báo cáo nhóm. |
+| Trần Hữu Thủy - 2A202604042 | Gán state và landmark cho `c2`, cung cấp ZIP `before` và `after`, rà lại lông mày và hai mắt trên `c2r`. |
+| Lê Hoàng Đức - 2A202603334 | Gán state và landmark cho `c3`, cung cấp ZIP `before` và `after`, sửa lý do review cho 23 frame và lý do che khuất cho hai điểm sống mũi. |
+| Nguyễn Mạnh Quang - 2A202603241 | Phụ trách lượt gán độc lập `c1-r2`, gồm video state và ba ảnh landmark tổng hợp, cung cấp hai ZIP overlap. |
