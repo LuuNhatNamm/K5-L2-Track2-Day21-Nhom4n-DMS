@@ -1,0 +1,29 @@
+layers:
+- name: A_state_frames
+  sample_n: 1440
+  confirmed_errors: 0
+  systemic: false
+- name: A_landmark_points
+  sample_n: 600
+  confirmed_errors: 0
+  systemic: false
+- name: B_events
+  sample_n: 5
+  confirmed_errors: 0
+permission_ok: true
+reference_ok: true
+guideline_ok: true
+coverage_ok: true
+review_complete: true
+notes:
+- Mẫu số cố định giữa before và after. Mỗi frame, điểm hoặc khoảng sự kiện được đếm
+  một lần trong tầng của nó.
+- State đếm ô frame thiếu driver hoặc mắc lỗi review_reason đã xác nhận. Khoảng 53–63
+  của c2 vắng mặt hợp lệ.
+- Landmark đếm ô điểm thuộc group sai, kể cả ô thiếu trong ảnh đó, và điểm có visibility_reason
+  thiếu ở các ảnh còn lại.
+- Sự kiện tính độ đầy đủ của 3 khoảng confirmed và 2 khoảng partial/pending được xác
+  thực trên video tổng hợp.
+- 'Nam xác nhận đã đối chiếu ảnh gốc và thông qua bốn mục cuối: A6 của c2r và A7 của
+  c1r, c2r, c3r. Hai cụm mắt c2r được chấp nhận với occluded và sunglasses. Bốn cờ
+  checker đã có quyết định trong review_log.csv.'
